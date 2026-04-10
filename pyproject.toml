@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "models2go"
+version = "1.0.0"
+description = "ML Security Models as a Service - CLI and Python SDK"
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "models2go.com" }
+]
+keywords = ["security", "ml", "phishing", "threat-intelligence", "malware"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.0",
+    "httpx>=0.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+]
+
+[project.scripts]
+m2g = "models2go.cli:main"
+models2go = "models2go.cli:main"
+
+[project.urls]
+Homepage = "https://models2go.com"
+Documentation = "https://models2go.com/docs"
+Repository = "https://github.com/models2go/models2go-cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["models2go"]
