@@ -4,10 +4,10 @@ build-backend = "hatchling.build"
 
 [project]
 name = "models2go"
-version = "1.0.0"
+version = "1.0.1"
 description = "ML Security Models as a Service - CLI and Python SDK"
 readme = "README.md"
-license = "MIT"
+license = {text = "MIT"}
 authors = [
     { name = "models2go.com" }
 ]

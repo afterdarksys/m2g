@@ -10,6 +10,29 @@ Scan URLs, emails, and files for threats using machine learning models.
 pip install models2go
 ```
 
+## Getting Started
+
+1. **Get an API key** at [models2go.com](https://models2go.com)
+
+2. **Configure the CLI**:
+
+```bash
+m2g config --api-key YOUR_API_KEY --url https://api.models2go.com
+```
+
+Or use environment variables:
+
+```bash
+export MODELS2GO_API_KEY=your-api-key
+export MODELS2GO_URL=https://api.models2go.com
+```
+
+3. **Verify it works**:
+
+```bash
+m2g health
+```
+
 ## Quick Start
 
 ### CLI Usage
